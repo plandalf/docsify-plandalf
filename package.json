@@ -1,0 +1,1 @@
+{"name":"docsify-plandalf","version":"1.0.0","author":"Plandalf","description":"Add Checkouts and Deadline timers to Docsify Markdown.","license":"MIT","keywords":["docsify","docsify-plugin","plandalf"],"files":["index.js","logo.png"],"scripts":{"test":"node --test test.cjs"}}
