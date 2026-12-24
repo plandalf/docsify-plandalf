@@ -6,13 +6,13 @@ The browser loads Plandalf's script at `https://<host>/js/plandalf-sdk.js` async
 
 Setup guide with screenshots: https://plandalf.com/docs/frameworks/docsify
 
-Download [1.0.0](https://github.com/plandalf/docsify-plandalf/releases/download/v1.0.0/docsify-plandalf-1.0.0.tgz), extract package/index.js as plandalf.js next to index.html and include it after your configuration and before Docsify. These are the defaults.
+Download [1.0.0](https://github.com/plandalf/docsify-plandalf/releases/download/v1.0.0/docsify-plandalf-1.0.0.tgz), extract package/index.js as docsify-plandalf.js next to index.html and include it after your configuration and before Docsify. These are the defaults.
 
 ```html
 <script>
 window.$docsify = { plandalf: {host:'admin.plandalf.dev', mode:'live', loadOnEveryPage:false} }
 </script>
-<script src="plandalf.js"></script>
+<script src="docsify-plandalf.js"></script>
 ```
 
 The script stays loaded across page changes. Invalid blocks produce a console warning with the page path. Remove the blocks and script tag to uninstall.
